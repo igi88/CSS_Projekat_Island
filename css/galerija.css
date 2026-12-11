@@ -1,0 +1,87 @@
+body {
+    margin: 0px;
+    font-family: Arial, sans-serif;
+    background-color: #E8F4F8;
+    color: #1B2A41;
+}
+
+header {
+    background-color: #1B2A41;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 5px;
+    color: #E8F4F8;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 5px 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+}
+
+nav ul li a:hover {
+    background-color: #4FD1A5;
+    color: #1B2A41;
+}
+
+.aktivan {
+    border-bottom: 3px solid #4FD1A5;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #1B2A41;
+    color: #E8F4F8;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+.galerija {
+    text-align: center;
+    padding: 20px;
+}
+
+.galerija h2 {
+    font-size: 32px;
+    text-transform: uppercase;
+}
+
+.slika {
+    display: inline-block;
+    width: 28%;
+    margin: 10px;
+    vertical-align: top;
+}
+
+.slika img {
+    width: 100%;
+    border: 4px solid white;
+    border-radius: 30px;
+}
+
+.slika img:hover {
+    border-color: #4FD1A5;
+    box-shadow: 8px 8px #1B2A41;
+}
+
+.slika p {
+    font-style: italic;
+    margin-top: 5px;
+}

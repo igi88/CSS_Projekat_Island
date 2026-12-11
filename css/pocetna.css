@@ -1,0 +1,123 @@
+body {
+    margin: 0px;
+    font-family: Arial, sans-serif;
+    background-color: #E8F4F8;
+    color: #1B2A41;
+}
+
+header {
+    background-color: #1B2A41;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 5px;
+    color: #E8F4F8;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 5px 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+}
+
+nav ul li a:hover {
+    background-color: #4fd1a5;
+    color: #1B2A41;
+}
+
+.aktivan {
+    border-bottom: 3px solid #4fd1a5;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #1B2A41;
+    color: #E8F4F8;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+.naslovna {
+    background-image: url("../slike/priroda_vodopad.jpeg");
+    background-size: cover;
+    height: 350px;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.naslovna h2 {
+    color: white;
+    font-size: 45px;
+    margin: 0px;
+}
+
+.naslovna p {
+    color: white;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.dugme {
+    background-color: #5DA9C9;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.4s;
+}
+
+.dugme:hover {
+    background-color: white;
+    box-shadow: 5px 5px #1B2A41;
+    color: #5DA9C9;
+}
+
+.najlepse {
+    text-align: center;
+    padding: 20px;
+}
+
+.najlepse h3 {
+    font-size: 28px;
+    text-transform: uppercase;
+}
+
+.kartica {
+    display: inline-block;
+    width: 28%;
+    margin: 10px;
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.kartica img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.kartica p {
+    height: 60px;
+}
+
+.kartica:hover {
+    background-color: #4fd1a5;
+}

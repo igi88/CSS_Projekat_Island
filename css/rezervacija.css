@@ -1,0 +1,128 @@
+body {
+    margin: 0px;
+    font-family: Arial, sans-serif;
+    background-color: #E8F4F8;
+    color: #1B2A41;
+}
+
+header {
+    background-color: #1B2A41;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 5px;
+    color: #E8F4F8;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 5px 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #E8F4F8;
+    padding: 8px 15px;
+}
+
+nav ul li a:hover {
+    background-color: #4FD1A5;
+    color: #1B2A41;
+}
+
+.aktivan {
+    border-bottom: 3px solid #4FD1A5;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #1B2A41;
+    color: #E8F4F8;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+.rezervacija {
+    width: 80%;
+    margin: 30px auto;
+    overflow: hidden;
+}
+
+.info {
+    float: left;
+    width: 30%;
+    margin-right: 5%;
+}
+
+.stavka {
+    background-color: white;
+    border-left: 6px solid #5DA9C9;
+    padding: 5px 15px;
+    margin-bottom: 10px;
+}
+
+.stavka:hover {
+    background-color: #4FD1A5;
+    border-left: 6px solid #1B2A41;
+    padding-left: 25px;
+}
+
+.podatak {
+    font-weight: bold;
+    color: #1B2A41;
+}
+
+
+form {
+    float: left;
+    width: 55%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="email"], input[type="date"], select, textarea {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #5DA9C9;
+}
+
+textarea {
+    height: 70px;
+}
+
+input:focus, select:focus, textarea:focus {
+    background-color: #E8F4F8;
+    border: 2px solid #1B2A41;
+}
+
+input[type="submit"] {
+    margin-top: 15px;
+    background-color: #1B2A41;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 20px;
+}
+
+input[type="submit"]:hover {
+    background-color: #4FD1A5;
+    color: #1B2A41;
+}
